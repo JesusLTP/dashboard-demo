@@ -2,7 +2,9 @@ import Dashboard from './views/Dashboard';
 
 function App() {
   return (
-    <Dashboard />
+    <div className="h-screen bg-gray-100">
+      <Dashboard />
+    </div>
   )
 }
 
